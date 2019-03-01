@@ -1,2 +1,1 @@
-Andrei Cristian
-Faculty of Computer Science, Iasi
+Andrei Cristian @ Faculty of Computer Science, Iasi
